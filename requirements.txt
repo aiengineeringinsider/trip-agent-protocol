@@ -1,0 +1,8 @@
+mcp==2.4.1
+a2a-sdk==1.4.1
+x402[evm,fastapi,httpx]==2.32.0
+ap2 @ git+https://github.com/google-agentic-commerce/AP2.git@e1ea56db72a6385bce3e5c1112b3a56ce60acb43
+openai>=3
+python-dotenv>=1
+uvicorn>=0.35
+pytest>=8

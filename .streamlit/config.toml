@@ -1,0 +1,14 @@
+[server]
+address = "127.0.0.1"      # this app can ask a wallet to pay, so keep it local
+
+[client]
+toolbarMode = "minimal"    # no Deploy button
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2459D3"
+textColor = "#141B2D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FB"

@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+run.json
+logs/
+trip-state.db*
+*_cache.json
